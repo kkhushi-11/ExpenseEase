@@ -132,3 +132,8 @@ GitHub: [kkhushi-11](https://github.com/kkhushi-11)
 ---
 
 If you find this project useful, feel free to explore the repository and share your feedback!
+## Screenshots
+
+### Dashboard
+
+![ExpenseEase Dashboard](screenshots/dashboard.png)
